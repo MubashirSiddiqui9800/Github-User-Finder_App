@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GitHub User Finder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex items-center justify-center">
+
+  <div class="bg-gray-800 p-6 rounded-xl w-96">
+    <h1 class="text-xl font-bold text-center mb-4">GitHub User Finder</h1>
+
+    <input
+      id="username"
+      type="text"
+      placeholder="Enter GitHub username"
+      class="w-full p-2 rounded text-black"
+    />
+
+    <button
+      onclick="getUser()"
+      class="w-full mt-3 bg-blue-600 p-2 rounded hover:bg-blue-700">
+      Search
+    </button>
+
+    <div id="result" class="mt-4 text-center"></div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
